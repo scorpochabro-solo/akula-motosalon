@@ -22,12 +22,12 @@
     const palette = parameters.get('palette')
     if (['yellow', 'carbon', 'orange', 'ice', 'lime', 'champagne'].includes(palette)) document.documentElement.dataset.palette = palette
   </script>
-  <script type="module" crossorigin src="./assets/index-CpBeh2sa.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-3Nfg0Is_.css">
+  <script type="module" crossorigin src="./assets/index-3reoeh4l.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_PmfTPN.css">
 </head>
 <body>
   <noscript>
-    <style>.pick-view,.menu-open,.reel,.suspension canvas,.diagnostic,.service-guide{display:none!important}.hotline span{display:inline}.catalog .categories{flex-wrap:wrap;display:flex}.categories a.category{min-height:44px;text-decoration:underline}.more,.showroom{display:none!important}#extra-categories{display:contents}</style>
+    <style>.pick-view,.menu-open,.reel,.diagnostic,.service-guide{display:none!important}.hotline span{display:inline}.catalog .categories{flex-wrap:wrap;display:flex}.categories a.category{min-height:44px;text-decoration:underline}.more,.showroom{display:none!important}#extra-categories{display:contents}</style>
   </noscript>
   <a class="skip" href="#catalog">Перейти к каталогу</a>
   <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="0" height="0">
@@ -165,11 +165,15 @@
     </section>
     <section class="service" id="service" aria-labelledby="service-title">
       <div class="service-lead pane">
-        <div class="machine">
-          <div class="suspension" role="img" aria-label="Амортизатор с витой пружиной">
-            <img class="fallback" src="./media/absorber.webp" alt="" width="900" height="1000" loading="lazy">
+        <div class="bay">
+          <div class="bay-frame">
+            <img class="bay-main" src="./media/bay-coil.webp" srcset="media/bay-coil-sm.webp 740w, media/bay-coil.webp 1254w" sizes="(max-width:740px) 100vw, max(53vw, 630px)" width="1254" height="1254" loading="lazy" decoding="async" alt="Мастер проверяет крепление переднего амортизатора квадроцикла AODES">
           </div>
-          <div class="turn-help" hidden><svg aria-hidden="true" class="icon "><use href="#turn"/></svg> Вращайте<span class="sr">Для поворота используйте стрелки, для сжатия пружины нажмите Enter.</span><button type="button" class="explode" aria-pressed="false">Разобрать</button></div>
+          <button class="inspect" type="button" aria-haspopup="dialog" aria-controls="part-view" hidden>
+            <svg class="leader" preserveAspectRatio="none" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 100V74L100 0" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
+            <span class="inspection-pin" aria-hidden="true"></span>
+            <span class="inspection-label"><svg aria-hidden="true" class="icon"><use href="#turn"/></svg>Амортизатор в 3D</span>
+          </button>
         </div>
         <div class="workshop">
           <p class="eyebrow"><i class="streak"></i>Мастерская</p>
@@ -178,7 +182,7 @@
             <a href="https://akulamotosalon.ru/motoservis/" data-topic="diagnosis"><span>Диагностика<small>Двигатель, электрика и ходовая</small></span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
             <a href="https://akulamotosalon.ru/motoservis/" data-topic="maintenance"><span>Техобслуживание<small>Масло, фильтры и плановый осмотр</small></span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
             <a href="https://akulamotosalon.ru/motoservis/" data-topic="repair"><span>Ремонт<small>Подвеска, тормоза и привод</small></span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
-            <a href="https://akulamotosalon.ru/motoservis/" data-topic="handover"><span>Подготовка к выдаче<small>Комплектация, проверка и первое ТО</small></span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
+            <a href="https://akulamotosalon.ru/motoservis/" data-topic="handover"><span>Подготовка к выдаче<small>Осмотр и проверка комплектации</small></span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
           </div>
           <div class="service-links">
             <a class="action" href="tel:+79641534242">Позвонить в сервис <svg aria-hidden="true" class="icon"><use href="#phone"/></svg></a>
@@ -202,8 +206,8 @@
           </figure>
           <div class="cases">
             <div class="symptom-list"></div>
-            <p class="guide-note">Подсказки помогут описать неисправность мастеру. Точную причину можно определить только при осмотре.</p>
-            <a href="https://aodes-mdv.ru/upload/dynamic/2025-05/26/Rukovodstvo_AODES_Pathcross_650-800-1000-7ec2a930.pdf#page=56" class="guide-manual" target="_blank" rel="noopener">Руководство AODES Pathcross, PDF <svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
+            <p class="guide-note">Точную причину определит мастер при осмотре.</p>
+            <a href="https://aodes-mdv.ru/upload/dynamic/2025-05/26/Rukovodstvo_AODES_Pathcross_650-800-1000-7ec2a930.pdf#page=56" class="guide-manual" target="_blank" rel="noopener">Руководство AODES Pathcross <span>PDF</span><svg aria-hidden="true" class="icon"><use href="#up-right"/></svg></a>
           </div>
         </div>
       </div>
@@ -309,6 +313,32 @@
       </select>
       <a class="gate-button" href="tel:+79641524242"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>+7 (964) 152-42-42</a>
       <div class="inquiry-links"><a class="text-link email-request" href="mailto:akula.moto@yandex.ru">Запросить фото и цену по почте<svg class="icon" aria-hidden="true"><use href="#up-right"/></svg></a></div>
+    </div>
+  </dialog>
+  <dialog id="part-view" aria-labelledby="part-title">
+    <button type="button" class="round detail-close" data-close aria-label="Закрыть модель" autofocus><svg aria-hidden="true" class="icon"><use href="#cross"/></svg></button>
+    <div class="part-layout">
+      <div class="part-stage">
+        <div class="suspension" role="img" aria-label="Амортизатор с витой пружиной">
+          <img class="fallback" src="./media/absorber.webp" alt="" width="900" height="1000" loading="lazy">
+        </div>
+        <div class="turn-help" hidden><svg aria-hidden="true" class="icon"><use href="#turn"/></svg>Вращайте модель<span class="sr">Для поворота используйте стрелки, для сжатия пружины нажмите Enter.</span></div>
+      </div>
+      <div class="part-info">
+        <p class="eyebrow"><i class="streak"></i>Передняя подвеска</p>
+        <h2 class="display" id="part-title">Амортизатор</h2>
+        <p class="part-copy">Пружина смягчает удар на кочке, а амортизатор гасит раскачку после неё.</p>
+        <p class="part-status" role="status">Загружаем 3D-модель…</p>
+        <div class="part-controls" hidden>
+          <p class="part-key" hidden>В центре пружина. Снизу шток, сверху корпус. Сбоку видны резервуар и регулятор.</p>
+          <div class="travel">
+            <label for="compression">Сжатие пружины</label>
+            <span class="travel-value" aria-hidden="true">0%</span>
+            <input id="compression" type="range" min="0" max="100" value="0">
+          </div>
+          <button type="button" class="explode" aria-pressed="false">Разобрать</button>
+        </div>
+      </div>
     </div>
   </dialog>
   <dialog id="detail" aria-labelledby="detail-title">
